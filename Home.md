@@ -1,5 +1,10 @@
+We ran our different programs on java, python and ConnectX.
 
+We have cc_all, cc and s_p.
 
+We collected data into an excel file.
+
+Here are the comparative graphs : 
 
 ![cc_all](https://user-images.githubusercontent.com/69587799/104620700-f5dec580-5697-11eb-933b-0e2773b9bcaa.png)
 
