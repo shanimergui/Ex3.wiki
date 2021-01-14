@@ -1,4 +1,4 @@
-We ran our different programs on java, python and ConnectX.
+We ran our different programs on java, python and NetworkX.
 
 We have cc_all, cc and s_p.
 
